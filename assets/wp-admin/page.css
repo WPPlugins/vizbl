@@ -1,0 +1,5 @@
+/* WooCommerce → Vizbl: the frame fills the window below the toolbar; the page around it keeps no padding or footer (VZ-2622). */
+#wpbody-content { padding-bottom: 0; }
+#wpfooter { display: none; }
+.vizbl-button-wrap { margin-bottom: 0; }
+#vizbl-button-frame { display: block; width: 100%; height: calc(100vh - 110px); border: 0; }
